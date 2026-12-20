@@ -1,67 +1,67 @@
 {
-  "timestamp": "2026-12-20T14:50:20.337996+00:00",
+  "timestamp": "2026-12-20T16:45:40.205464+00:00",
   "metrics": {
-    "total": 614,
-    "pings_count": 614,
-    "median_ping": 0.089,
-    "mean_ping": 0.084,
-    "stdev_ping": 0.038,
-    "good_thr": 0.089,
-    "bad_thr": 0.222,
-    "good": 316,
-    "medium": 298,
+    "total": 627,
+    "pings_count": 627,
+    "median_ping": 0.09,
+    "mean_ping": 0.086,
+    "stdev_ping": 0.037,
+    "good_thr": 0.09,
+    "bad_thr": 0.225,
+    "good": 341,
+    "medium": 286,
     "bad": 0,
     "regions": {
-      "eu": 433,
+      "eu": 445,
       "us": 135,
-      "ru": 38,
+      "ru": 39,
       "asia": 8
     },
     "types": {
-      "mtproto": 614
+      "mtproto": 627
     }
   },
   "recommendations": {
     "recommended_timeout_mt": 8,
     "recommended_max_ping": 1.5,
     "recommended_workers": 200,
-    "current_avg_ping": 0.084,
-    "current_median_ping": 0.089,
-    "current_stdev_ping": 0.038,
-    "total_proxies": 614,
-    "trend_median_ping": 0.0,
+    "current_avg_ping": 0.086,
+    "current_median_ping": 0.09,
+    "current_stdev_ping": 0.037,
+    "total_proxies": 627,
+    "trend_median_ping": 0.001,
     "trend_direction": "stable"
   },
-  "anomalies_count": 31,
+  "anomalies_count": 32,
   "model": {
-    "cv_f1": 0.9991,
+    "cv_f1": 1.0,
     "report": {
       "0": {
         "precision": 1.0,
         "recall": 1.0,
         "f1-score": 1.0,
-        "support": 82.0
+        "support": 60.0
       },
       "1": {
         "precision": 1.0,
         "recall": 1.0,
         "f1-score": 1.0,
-        "support": 532.0
+        "support": 567.0
       },
       "accuracy": 1.0,
       "macro avg": {
         "precision": 1.0,
         "recall": 1.0,
         "f1-score": 1.0,
-        "support": 614.0
+        "support": 627.0
       },
       "weighted avg": {
         "precision": 1.0,
         "recall": 1.0,
         "f1-score": 1.0,
-        "support": 614.0
+        "support": 627.0
       }
     },
-    "threshold": 0.1335
+    "threshold": 0.135
   }
 }
