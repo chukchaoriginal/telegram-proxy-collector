@@ -1,8 +1,8 @@
 {
-  "last_update": "2026-12-21T04:50:39.948507+00:00",
-  "unique_collected": 3361,
-  "checked": 3361,
-  "valid": 1262,
+  "last_update": "2026-12-21T06:56:04.414161+00:00",
+  "unique_collected": 3498,
+  "checked": 3498,
+  "valid": 1313,
   "manual_count": 10,
   "sources_ok": 35,
   "sources_failed": 21,
@@ -296,9 +296,9 @@
     },
     "https://raw.githubusercontent.com/MustafaBaqer/VestraNet-Nodes/refs/heads/main/protocols/mtproto.txt": {
       "stage": "mtproto",
-      "mtproto": 559,
+      "mtproto": 656,
       "socks5": 0,
-      "total": 559,
+      "total": 656,
       "ok": true
     },
     "https://moonlunavpn.com/proxies.txt": {
@@ -395,8 +395,8 @@
     "https://raw.githubusercontent.com/ProxyScrape/free-proxy-list/refs/heads/main/proxies/all/data.txt": {
       "stage": "socks5",
       "mtproto": 0,
-      "socks5": 558,
-      "total": 558,
+      "socks5": 607,
+      "total": 607,
       "ok": true
     }
   }
