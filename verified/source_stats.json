@@ -1,8 +1,8 @@
 {
-  "last_update": "2026-12-21T06:56:04.414161+00:00",
-  "unique_collected": 3498,
-  "checked": 3498,
-  "valid": 1313,
+  "last_update": "2026-12-21T08:49:27.361725+00:00",
+  "unique_collected": 3476,
+  "checked": 3476,
+  "valid": 1264,
   "manual_count": 10,
   "sources_ok": 35,
   "sources_failed": 21,
@@ -296,9 +296,9 @@
     },
     "https://raw.githubusercontent.com/MustafaBaqer/VestraNet-Nodes/refs/heads/main/protocols/mtproto.txt": {
       "stage": "mtproto",
-      "mtproto": 656,
+      "mtproto": 538,
       "socks5": 0,
-      "total": 656,
+      "total": 538,
       "ok": true
     },
     "https://moonlunavpn.com/proxies.txt": {
@@ -374,8 +374,8 @@
     "https://gist.githubusercontent.com/December000/fd23d2530ffc29264297a5e687a79ecd/raw/all.yaml": {
       "stage": "socks5",
       "mtproto": 0,
-      "socks5": 0,
-      "total": 0,
+      "socks5": 2,
+      "total": 2,
       "ok": true
     },
     "https://raw.githubusercontent.com/CB-X2-Jun/proxy-lists/main/proxy.txt": {
@@ -388,15 +388,15 @@
     "https://raw.githubusercontent.com/CB-X2-Jun/proxy-lists/main/public/proxies.json": {
       "stage": "socks5",
       "mtproto": 0,
-      "socks5": 11,
-      "total": 11,
+      "socks5": 15,
+      "total": 15,
       "ok": true
     },
     "https://raw.githubusercontent.com/ProxyScrape/free-proxy-list/refs/heads/main/proxies/all/data.txt": {
       "stage": "socks5",
       "mtproto": 0,
-      "socks5": 607,
-      "total": 607,
+      "socks5": 633,
+      "total": 633,
       "ok": true
     }
   }
