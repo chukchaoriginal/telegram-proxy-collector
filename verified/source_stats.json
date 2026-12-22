@@ -1,11 +1,11 @@
 {
-  "last_update": "2026-12-22T06:42:00.607576+00:00",
-  "unique_collected": 3302,
-  "checked": 3302,
-  "valid": 1229,
+  "last_update": "2026-12-22T08:44:12.853728+00:00",
+  "unique_collected": 3351,
+  "checked": 3351,
+  "valid": 1179,
   "manual_count": 10,
-  "sources_ok": 35,
-  "sources_failed": 21,
+  "sources_ok": 36,
+  "sources_failed": 20,
   "sources": {
     "https://raw.githubusercontent.com/kort0881/telegram-proxy-collector/main/proxy_ru.txt": {
       "stage": "mtproto",
@@ -254,10 +254,10 @@
     },
     "https://raw.githubusercontent.com/klondike0x/mtp4tg-proxies/refs/heads/main/all_proxies.txt": {
       "stage": "mtproto",
-      "mtproto": 0,
+      "mtproto": 249,
       "socks5": 0,
-      "total": 0,
-      "ok": false
+      "total": 249,
+      "ok": true
     },
     "https://raw.githubusercontent.com/weltimistar777-crypto/MTProxy/refs/heads/main/proxy.txt": {
       "stage": "mtproto",
@@ -296,9 +296,9 @@
     },
     "https://raw.githubusercontent.com/MustafaBaqer/VestraNet-Nodes/refs/heads/main/protocols/mtproto.txt": {
       "stage": "mtproto",
-      "mtproto": 625,
+      "mtproto": 535,
       "socks5": 0,
-      "total": 625,
+      "total": 535,
       "ok": true
     },
     "https://moonlunavpn.com/proxies.txt": {
@@ -395,8 +395,8 @@
     "https://raw.githubusercontent.com/ProxyScrape/free-proxy-list/refs/heads/main/proxies/all/data.txt": {
       "stage": "socks5",
       "mtproto": 0,
-      "socks5": 487,
-      "total": 487,
+      "socks5": 392,
+      "total": 392,
       "ok": true
     }
   }
